@@ -126,4 +126,5 @@
     <string name="monitor_errors_with_sentry">Fuatilia Hitilafu ukitumia Sentry</string>
     <string name="monitor_error">Fuatilia Hitilafu</string>
     <string name="monitor_information">Tumia Sentry kuripoti hitilafu kiotomatiki ili kurekebisha **matatizo ya programu** kwa haraka zaidi na kuboresha uthabiti. Ni data muhimu tu ya kiufundi inayokusanywa.</string>
+    <string name="datawiper_enable_title">Washa DataWiper</string>
 </resources>
